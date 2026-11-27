@@ -8,8 +8,8 @@
 
 | Deliverable | Link |
 |---|---|
-| Tableau Dashboard | [View Live Dashboard](#) |
-| GitHub Repository | [github.com/sehajreetkaur/supply-chain-disruption-intelligence](https://public.tableau.com/views/Book1_17737774184580/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
+| Tableau Dashboard | [View Live Dashboard](https://public.tableau.com/views/Book1_17737774184580/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
+| GitHub Repository | [github.com/sehajreetkaur/supply-chain-disruption-intelligence](https://github.com/sehajreetkaur/supply-chain-disruption-intelligence) |
 
 ---
 
@@ -141,8 +141,8 @@ Data & ML              Visualisation       Infrastructure
 Python 3.9             Tableau Desktop     GitHub
 pandas · numpy         Matplotlib          Jupyter Notebooks
 scikit-learn           Seaborn             VS Code
-XGBoost 2.1            Plotly
-SHAP 0.49
+XGBoost 1.7
+SHAP 0.47
 joblib
 ```
 
@@ -154,7 +154,7 @@ joblib
 supply-chain-disruption-intelligence/
 │
 ├── data/
-│   ├── SCMS_Delivery_History.csv        ← raw dataset (download from Kaggle)
+│   ├── SCMS_Delivery_History.csv        ← raw dataset (included; source: Kaggle)
 │   ├── SCMS_cleaned.csv                 ← after Phase 1 cleaning
 │   ├── SCMS_features.csv                ← after Phase 2 engineering
 │   ├── SCMS_risk_scores.csv             ← ML model output
@@ -166,7 +166,7 @@ supply-chain-disruption-intelligence/
 │   └── 03_model_xgboost.ipynb           ← Phase 3: XGBoost + SHAP
 │
 ├── outputs/
-│   ├── figures/                         ← 17 charts auto-saved
+│   ├── figures/                         ← 16 charts auto-saved
 │   └── models/
 │       └── xgboost_delay_model.pkl      ← trained model
 │
@@ -191,9 +191,9 @@ cd supply-chain-disruption-intelligence
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Download dataset
-# Go to kaggle.com → search "Supply Chain Shipment Pricing Data"
-# Download and place CSV in data/ folder as SCMS_Delivery_History.csv
+# 3. Dataset
+# The raw dataset is already included at data/SCMS_Delivery_History.csv
+# (original source: Kaggle → "Supply Chain Shipment Pricing Data")
 
 # 4. Run notebooks in order
 jupyter notebook

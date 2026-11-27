@@ -1,0 +1,10 @@
+pandas==2.3.3
+numpy==2.0.2
+scikit-learn==1.5.2
+xgboost==1.7.6
+shap==0.47.0
+matplotlib==3.9.4
+seaborn==0.13.2
+joblib==1.5.3
+ipykernel==6.31.0
+jupyter
